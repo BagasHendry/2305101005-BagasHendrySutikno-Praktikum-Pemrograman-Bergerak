@@ -34,13 +34,14 @@ selama satu semester.
 1. Clone repository dari GitHub menggunakan perintah berikut:
 
 git clone https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum-Pemrograman-Bergerak.git
-Buka folder repository menggunakan Visual Studio Code atau Android Studio.
 
-2. Pilih folder pertemuan yang ingin dijalankan.
+2. Buka folder repository menggunakan Visual Studio Code atau Android Studio.
 
-3. Pastikan seluruh dependency atau library yang dibutuhkan sudah terpasang.
+3. Pilih folder pertemuan yang ingin dijalankan.
 
-4. Jalankan aplikasi sesuai dengan teknologi yang digunakan pada masing-masing praktikum.
+4. Pastikan seluruh dependency atau library yang dibutuhkan sudah terpasang.
+
+5. Jalankan aplikasi sesuai dengan teknologi yang digunakan pada masing-masing praktikum.
 
 ## Referensi
 
