@@ -19,9 +19,15 @@ selama satu semester.
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | [Topik Praktikum 01](./pertemuan-01/) | [Folder](./pertemuan-01/) |
-| 02 | [Topik Praktikum 02](./pertemuan-02/) | [Folder](./pertemuan-02/) |
-| 03 | [Topik Praktikum 03](./pertemuan-03/) | [Folder](./pertemuan-03/) |
+| 01 | [Praktikum 01]. | [Folder](./pertemuan-01/) |
+| 02 | [Praktikum 02]. | [Folder](./pertemuan-02/) |
+| 03 | [Praktikum 03]. | [Folder](./pertemuan-03/) |
+| 04 | [Praktikum 04]. | [Folder](./pertemuan-04/) |
+| 05 | [Praktikum 05]. | [Folder](./pertemuan-05/) |
+| 06 | [Praktikum 06]. | [Folder](./pertemuan-06/) |
+| 07 | [Praktikum 07]. | [Folder](./pertemuan-07/) |
+| 08 | [Praktikum 08]. | [Folder](./pertemuan-08/) |
+
 
 ## Cara Menjalankan Aplikasi
 
