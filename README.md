@@ -33,7 +33,6 @@ selama satu semester.
 
 1. Clone repository dari GitHub menggunakan perintah berikut:
 
-|---|
 | git clone https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum-Pemrograman-Bergerak.git |
 
 2. Buka folder repository menggunakan Visual Studio Code atau Android Studio.
