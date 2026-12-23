@@ -31,8 +31,16 @@ selama satu semester.
 
 ## Cara Menjalankan Aplikasi
 
-Tuliskan langkah-langkah menjalankan aplikasi
-sesuai teknologi yang digunakan.
+1. Clone repository dari GitHub menggunakan perintah berikut:
+
+git clone https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum-Pemrograman-Bergerak.git
+Buka folder repository menggunakan Visual Studio Code atau Android Studio.
+
+2. Pilih folder pertemuan yang ingin dijalankan.
+
+3. Pastikan seluruh dependency atau library yang dibutuhkan sudah terpasang.
+
+4. Jalankan aplikasi sesuai dengan teknologi yang digunakan pada masing-masing praktikum.
 
 ## Referensi
 
