@@ -2,12 +2,12 @@
 
 ## Identitas Mahasiswa
 
-- Nama: [Nama Lengkap]
-- NIM: [NIM]
-- Kelas: [Kelas]
-- Program Studi: [Program Studi]
+- Nama: Bagas Hendry Sutikno
+- NIM: 2305101005
+- Kelas: 7B
+- Program Studi: Teknik Informatika
 - Mata Kuliah: Mobile Programming
-- Tahun Akademik: [Tahun Akademik]
+- Tahun Akademik: 2026/2027
 
 ## Deskripsi
 
