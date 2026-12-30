@@ -19,7 +19,7 @@ selama satu semester.
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | [Topik Praktikum 01] | [Folder](./Praktikum1/) |
+| 01 | [Topik Praktikum 01] | [Folder]([./Praktikum1/](https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum-Pemrograman-Bergerak/tree/main/Modul%20Pk%20Salim/Praktikum1)) |
 | 02 | [Topik Praktikum 02] | [Folder](./Praktikum2/) |
 | 03 | [Topik Praktikum 03] | [Folder](./Parktikum3/) |
 | 04 | [Topik Praktikum 03] | [Folder](./Parktikum4/) |
