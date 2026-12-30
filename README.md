@@ -19,14 +19,14 @@ selama satu semester.
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | [Topik Praktikum 01] | [Folder]([./Praktikum1/](https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum-Pemrograman-Bergerak/tree/main/Modul%20Pk%20Salim/Praktikum1)) |
-| 02 | [Topik Praktikum 02] | [Folder](./Modul Pk Salim/Praktikum1./) |
-| 03 | [Topik Praktikum 03] | [Folder](./Parktikum3/) |
-| 04 | [Topik Praktikum 03] | [Folder](./Parktikum4/) |
-| 05 | [Topik Praktikum 03] | [Folder](./Parktikum5/) |
-| 06 | [Topik Praktikum 03] | [Folder](./Parktikum6/) |
-| 07 | [Topik Praktikum 03] | [Folder](./Parktikum7/) |
-| 08 | [Topik Praktikum 03] | [Folder](./Parktikum8/) |
+| 01 | [Topik Praktikum 01] | [Folder](<Modul Pk Salim/Praktikum1>) |
+| 02 | [Topik Praktikum 02] | [Folder](<Modul Pk Salim/Praktikum2>) |
+| 03 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum3>) |
+| 04 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum4>) |
+| 05 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum5>) |
+| 06 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum6>) |
+| 07 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum7>) |
+| 08 | [Topik Praktikum 03] | [Folder](<Modul Pk Salim/Praktikum8>) |
 
 ## Cara Menjalankan Aplikasi
 
