@@ -50,6 +50,8 @@ git clone https://github.com/BagasHendry/2305101005-BagasHendrySutikno-Praktikum
 Referensi yang digunakan dalam kegiatan praktikum meliputi:
 
 -Materi dan modul praktikum Mobile Programming.
+
 -Dokumentasi resmi teknologi yang digunakan.
+
 -Sumber pembelajaran dan referensi pemrograman lainnya.
 
