@@ -7,7 +7,7 @@
 - Kelas: 7B
 - Program Studi: Teknik Informatika
 - Mata Kuliah: Mobile Programming
-- Tahun Akademik: 2026-2027
+- Tahun Akademik: 2026/2027
 
 ## Deskripsi
 
